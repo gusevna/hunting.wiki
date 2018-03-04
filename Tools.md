@@ -1,7 +1,3 @@
 sqlmap
-***
-
 dirsearch
-***
-
 theHarvester
