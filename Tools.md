@@ -1,0 +1,3 @@
+sqlmap
+dirsearch
+theHarvester
